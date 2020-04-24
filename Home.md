@@ -41,9 +41,12 @@ Membuat Aplikasi Buku Alamat
 14. Menambahkan CSS pada app.component.css. CSS .container akan membuat tampilan card memiliki batas 100px di kanan dan kiri serta batas 50px di atas dan bawah. 
 ![79320405-fe04ab80-7f33-11ea-8572-7c3feed35432](https://user-images.githubusercontent.com/62319906/80220576-40359780-866e-11ea-9dc4-ab16ba3cd926.png)
 
-15. Kemudian membuat list menu. Tambahkan kode pada bagian berikut ini Pada app.module.ts. image
+15. Kemudian membuat list menu. Tambahkan kode pada bagian berikut ini Pada app.module.ts. 
+![79320615-48862800-7f34-11ea-9916-deecfb25ec8b](https://user-images.githubusercontent.com/62319906/80220603-462b7880-866e-11ea-9ad1-0cc8937c17ec.png)
 
-16. Tuliskan juga pada app.component.html image
+
+16. Tuliskan juga pada app.component.html 
+![79320697-6a7faa80-7f34-11ea-9b36-9f13354556cc](https://user-images.githubusercontent.com/62319906/80220600-4592e200-866e-11ea-99db-935736a1178e.png)
 
 17. Kemudian menambahkan dialog. Tambahkan modul MatDialog, MatFormField, dan MatInput pada app.module.ts image
 
