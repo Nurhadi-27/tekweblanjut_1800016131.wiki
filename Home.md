@@ -1,0 +1,131 @@
+Membuat Aplikasi Buku Alamat
+
+1. Pertama pastikan laptop/komputer anda sudah di install aplikasi node.js atau yang pada pertemuan sebelumnya.
+
+2. Kemudian buka CMD dan tuliskan "ng new buku-alamat", jika sudah maka akan muncul tulisan "Would you like to add Angular routing? (y/N)" maka pilihlah "y". kemudian pilih lagi "CSS". image
+
+3. Jika sudah kemudian tuliskan "ng s" Capture
+
+4. Kemudian buka browser anda dan tuliskan "localhost:4200"
+
+5. Setelah itu buka SublimeText untuk membuka semua folder yang telah di buat di angular image
+
+6. Kemudian memasangkan template, dengan menuliskan di CMD : "ng add @angular/material", kemudian pilihlah tema nya image
+
+7. memasang beberapa komponen UI kedalam aplikasi. Dengan Memasukkan modul komponen Material Desain kedalam modul "app.module.ts" Buka file "app.module.ts" dan import modul maerial desain seperti pada kode program berikut: image
+
+8. Kemudian Memasukkan komponen desain pada app.component.html image
+
+9.Tambahkan CSS pada file app.component.css dengan kode berikut ini: image
+
+10. Menambahkan modul komponen Button pada app.module.ts image
+
+11. Tambahkan button pada app.component.html didalam Toolbar image
+
+12. Memasukkan komponen Card, List, dan Icon kedalam app.module.ts image
+
+13. Membuat desain card pada app.component.html. Gambar pada matListAvatar mengarah pada folder src/assets. Oleh sebab itu Anda perlu menambahkan gambar dengan nama avatar.png agar gambar tersebut muncul sebagai avatar pada list yang dibuat. image
+
+14. Menambahkan CSS pada app.component.css. CSS .container akan membuat tampilan card memiliki batas 100px di kanan dan kiri serta batas 50px di atas dan bawah. image
+
+15. Kemudian membuat list menu. Tambahkan kode pada bagian berikut ini Pada app.module.ts. image
+
+16. Tuliskan juga pada app.component.html image
+
+17. Kemudian menambahkan dialog. Tambahkan modul MatDialog, MatFormField, dan MatInput pada app.module.ts image
+
+18. Membuat Component baru untuk membuat desain dialog. Melalui terminal,tuliskan perintah berikut. " ng generate component tambah-alamat"
+
+19. Pada saat komponen baru dibuat, secara otomatis sistem Angular juga menambahkan kode baru pada app.module.ts. Kode baru tersebut adalah: image
+
+20. Karena komponen baru tersebut akan ditampilkan sebagai Dialog maka kita perlu menambahkan komponen tersebut pada atribut EntryComponents yang ada pada app.module.ts. image
+
+21. Membuat desain HTML untuk menambahkan alamat baru. Pada file tambah-alamat/tambah-alamat.component.html buatlah kode HTML berikut: image
+
+22. Menambahkan perintah untuk menampilkan dialog dengan cara menambahkan kode pada file app.component.ts. image
+
+23. Tambahkan perintah (click)="tambahAlamat()" pada file app.component.html. image
+
+24. Buatlah komponen baru dengan menuliskan perintah berikut ini pada terminal : ng generate component detail-alamat
+
+25. Tambahkan kode HTML berikut ini pada detail-alamat.component.html: image
+
+26. Tambahkan juga komponen DetailAlamatComponent pada app.component.ts dan buat juga fungsi untuk membuka dialog. image
+
+27. Kemudian panggil fungsi detailAlamat() melalui tombol DETAIL pada list menu. image
+
+28. membuat komponen dialog-konfirmasi menggunakan perintah berikut ini. Perintah ini adalah shortcut untuk membuat komponen baru pada Angular. ng g c dialog-konfirmasi
+
+29. Menambahkan DialogKonfirmasiComponent pada atribut entryComponents pada file app.module.ts.Import komponen DialogKonfirmasiComponent pada app.component.ts dan tambahkan fungsi untuk menampilkan dialog. image
+
+30. tambahkan kode HTML pada file dialog-konfirmasi/dialog-konfirmasi.html. image
+
+31. menambahkan fungsi konfirmasi() pada dialog-konfirmasi/dialog-konfirmasi.ts untuk memberikan nilai true saat pengguna menekan tombol Ya, Hapus!. image
+
+32. Mengunduh file dari repositori github https://github.com/faridsurya/restapi_codeigniter3. Ekstraksi file aplikasi dan pindahkan pada folder htdocs pada XAMPP. Ubah nama folder menjadi rest-api. image image
+
+33. memasang modul HTTP pada app.module.ts seperti tampak pada kode berikut: image
+
+34. Berikutnya adalah membuat api.service.ts dengan menjalankan perintah berikut ini melalui terminal. " ng g service api"
+
+35. Perintah ng g service api akan menciptakan dua file yaitu api.service.spec.ts dan api.service.ts. Tuliskan kode berikut ini pada file api.service.ts. image
+
+35. Selanjutnya adalah membuat fungsi pada api.service.ts. Perhatikan kode berikut: image
+
+37. Setelah itu, memanggil data pada server melalui komponen app.component.ts. Tambahkan kode berikut ini pada file app.component.ts. image
+
+38. Jalankan aplikasi Angular dan periksa halaman console pada browser. Fokus pada bagian Network dan perhatikan gambar berikut: image
+
+39. Membuat Mysql database. Untuk melakukan hal ini, buatlah data dummy pada Mysql database. Buka aplikasi Phpmyadmin melalui browser dengan alamat localhost/phpmyadmin. Buatlah database baru dengan nama buku_alamat. image
+
+40. Buatlah data sample dengan mengeksekusi kode sql berikut ini: image
+
+41. Buka file pada application/config/database.php dan isikan buku_alamat pada atribut database sesuai dengan nama database yang sudah kita buat pada langkah pertama. image
+
+42. Berikutnya buka file application/controllers/Api.php yang ada pada aplikasi API Codeigniter. image
+
+43. Kemudian coba menggunakan link ini "http://localhost/rest-api/index.php/api/data " image
+
+44. update file api.service.ts sehingga menjadi seperti kode berikut: image
+
+45. Update file app.component.ts. image
+
+46. update file app.component.html sehingga seperti pada kode berikut: image
+
+47. buka kembali file api.service.ts dan sesuaikan kode sehingga menjadi seperti dibawah ini: image
+
+48. buka file tambah-alamat.component.ts. Sesuaikan kode terhadap penambahan kode berikut: image
+
+49. buka file tambah-alamat.component.html dan sesuaikan sehigga kode menjadi seperti berikut ini: image
+
+50. tambahkan modul Form pada app.module.ts. Buka file tersebut dan sesuaikan kode dengan tambahan berikut: image
+
+51. buka file app.component.ts dan sesuaikan kode menjadi seperti dibawah ini: image
+
+52. sesuaiakan trigger pada tombol yang membuka dialog detail data pada file app.component.html. image
+
+53. buka file app.component.ts dan sesuaikan kode dengan kode berikut: image
+
+54. buka file detail-alamat.component.ts dan sesuaikan kode menjadi seperti berikut: image
+
+55. buka file detail-alamat.component.html dan sesuaikan kode menjadi seperti berikut ini: image
+
+56. buka file app.component.html dan pastikan tombol Edit Data sudah memuat perintah untuk membuka dialog, dilengkapi dengan parameter item (editAlamat(item)). image
+
+57. sesuaikan kode pada app.component.ts sehingga fungsi untuk menampilkan dialog formulir menjadi seperti berikut: image
+
+58. sesuaikan file tambah-alamat.component.ts menjadi seperti di bawah ini: image
+
+59. Kita juga perlu melakukan modifikasi juga terhadap file app.component.ts untuk fungsi buatAlamat() agar fungsi simpan(data) memiliki dua fungsi yakni menambahkan data baru atau memperbarui data yang sudah ada. Sesuaikan kode pada app.component.ts menjadi seperti berikut ini: image
+
+60. Untuk menambahka fungsi penghapusan data, kita perlu untuk melakukan modifikasi pada app.component.ts. Sesuaikan kode sehigga menjadi seperti berikut: image
+
+61. Pastikan perintah hapus pada tombol sudah dilengkapi dengan paramter id data. image
+
+62. Semua fungsi CRUD pada aplikasi Angular sudah tersedia. Tahap terakhir adalah mendistribusikan aplikasi Angular agar dapat dijalankan pada browser. Jalankan perintah berikut ini: image
+
+63. File-file di atas merupakan file hasil deployment Angular yang dapat dijalankan di berbagai lingkungan misalnya web, ekstensi Chrome, aplikasi desktop, maupun aplikasi mobile. Pindahkan isi folder tersebut pada folder htdocs pada Xampp. Pastikan nama folder pada htdocs adalah buku-alamat. Akses melalui browser dengan alamat localhost/buku-alamat. Itulah aplikasi Angular pertama Anda yang berhasil didistribusikan dalam web. image
+
+64. HASIL AKHIR: image image image image
+
+Kesulitan dalam mengerjakan tugas ini adalah materi yang banyak, tetapi dengan pemahaman yang masih minim dikarenakan kuliah online. Kemudian dalam mengerjakan tugas ini harus teliti, karena jika ada kesalahan walaopun itu kecil maka tidak akan berhasil.
