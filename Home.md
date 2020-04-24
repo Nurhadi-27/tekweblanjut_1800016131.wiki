@@ -181,8 +181,10 @@ Membuat Aplikasi Buku Alamat
 62. Semua fungsi CRUD pada aplikasi Angular sudah tersedia. Tahap terakhir adalah mendistribusikan aplikasi Angular agar dapat dijalankan pada browser. Jalankan perintah berikut ini: 
 ![79335343-0d8fee80-7f4c-11ea-8d8d-cd897a765750](https://user-images.githubusercontent.com/62319906/80226667-db326f80-8676-11ea-8ead-28d648e9a4fa.png)
 
-63. File-file di atas merupakan file hasil deployment Angular yang dapat dijalankan di berbagai lingkungan misalnya web, ekstensi Chrome, aplikasi desktop, maupun aplikasi mobile. Pindahkan isi folder tersebut pada folder htdocs pada Xampp. Pastikan nama folder pada htdocs adalah buku-alamat. Akses melalui browser dengan alamat localhost/buku-alamat. Itulah aplikasi Angular pertama Anda yang berhasil didistribusikan dalam web. image
+63. File-file di atas merupakan file hasil deployment Angular yang dapat dijalankan di berbagai lingkungan misalnya web, ekstensi Chrome, aplikasi desktop, maupun aplikasi mobile. Pindahkan isi folder tersebut pada folder htdocs pada Xampp. Pastikan nama folder pada htdocs adalah buku-alamat. Akses melalui browser dengan alamat localhost/buku-alamat. Itulah aplikasi Angular pertama Anda yang berhasil didistribusikan dalam web. 
+![79335405-2ef0da80-7f4c-11ea-9326-1fab95874ae6](https://user-images.githubusercontent.com/62319906/80226681-de2d6000-8676-11ea-8d7d-be2152b637a5.png)
 
-64. HASIL AKHIR: image image image image
+64. HASIL AKHIR: 
+![79335545-63fd2d00-7f4c-11ea-9e68-3ceec50f4ed4](https://user-images.githubusercontent.com/62319906/80226678-dd94c980-8676-11ea-99bd-d60ff459741f.png)
 
-Kesulitan dalam mengerjakan tugas ini adalah materi yang banyak, tetapi dengan pemahaman yang masih minim dikarenakan kuliah online. Kemudian dalam mengerjakan tugas ini harus teliti, karena jika ada kesalahan walaopun itu kecil maka tidak akan berhasil.
+Kesulitan dalam mengerjakan tugas ini adalah materi yang banyak, tetapi dengan pemahaman yang masih minim dikarenakan kuliah online. Kemudian dalam mengerjakan tugas ini harus teliti, karena jika ada kesalahan walaupun itu kecil maka tidak akan berhasil.
