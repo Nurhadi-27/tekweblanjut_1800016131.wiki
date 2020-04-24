@@ -29,11 +29,14 @@ Membuat Aplikasi Buku Alamat
 10. Menambahkan modul komponen Button pada app.module.ts 
 ![79319869-1a541880-7f33-11ea-861b-55e55aa4ac07](https://user-images.githubusercontent.com/62319906/80219831-38c1be80-866d-11ea-8c47-90ea9dae4e58.png)
 
-11. Tambahkan button pada app.component.html didalam Toolbar image
+11. Tambahkan button pada app.component.html didalam Toolbar 
+![79320120-74ed7480-7f33-11ea-9af5-5df776fb5e14](https://user-images.githubusercontent.com/62319906/80220589-43c91e80-866e-11ea-9a64-ffe31df26c55.png)
 
-12. Memasukkan komponen Card, List, dan Icon kedalam app.module.ts image
+12. Memasukkan komponen Card, List, dan Icon kedalam app.module.ts 
+![79320252-b9791000-7f33-11ea-97e7-de2a00d1b33a](https://user-images.githubusercontent.com/62319906/80220586-43308800-866e-11ea-91a7-c0c7f5f4fccc.png)
 
-13. Membuat desain card pada app.component.html. Gambar pada matListAvatar mengarah pada folder src/assets. Oleh sebab itu Anda perlu menambahkan gambar dengan nama avatar.png agar gambar tersebut muncul sebagai avatar pada list yang dibuat. image
+13. Membuat desain card pada app.component.html. Gambar pada matListAvatar mengarah pada folder src/assets. Oleh sebab itu Anda perlu menambahkan gambar dengan nama avatar.png agar gambar tersebut muncul sebagai avatar pada list yang dibuat. 
+![79320352-e75e5480-7f33-11ea-875f-228a6614574b](https://user-images.githubusercontent.com/62319906/80220582-41ff5b00-866e-11ea-9196-08cba91737cc.png)
 
 14. Menambahkan CSS pada app.component.css. CSS .container akan membuat tampilan card memiliki batas 100px di kanan dan kiri serta batas 50px di atas dan bawah. image
 
