@@ -84,13 +84,16 @@ Membuat Aplikasi Buku Alamat
 29. Menambahkan DialogKonfirmasiComponent pada atribut entryComponents pada file app.module.ts.Import komponen DialogKonfirmasiComponent pada app.component.ts dan tambahkan fungsi untuk menampilkan dialog. 
 ![79328861-eb44a380-7f40-11ea-9496-2e1165a47194](https://user-images.githubusercontent.com/62319906/80222655-5f81f400-8671-11ea-947b-af985caff883.png)
 
-30. tambahkan kode HTML pada file dialog-konfirmasi/dialog-konfirmasi.html. image
+30. tambahkan kode HTML pada file dialog-konfirmasi/dialog-konfirmasi.html.
+![79328909-04e5eb00-7f41-11ea-89d0-cd14be6e7856](https://user-images.githubusercontent.com/62319906/80222644-5ee95d80-8671-11ea-9c5f-a4fac8cddb6a.png)
 
-31. menambahkan fungsi konfirmasi() pada dialog-konfirmasi/dialog-konfirmasi.ts untuk memberikan nilai true saat pengguna menekan tombol Ya, Hapus!. image
+31. menambahkan fungsi konfirmasi() pada dialog-konfirmasi/dialog-konfirmasi.ts untuk memberikan nilai true saat pengguna menekan tombol Ya, Hapus!. 
+![79329017-352d8980-7f41-11ea-99ff-30bcbd73e649](https://user-images.githubusercontent.com/62319906/80222641-5db83080-8671-11ea-9482-1aa30fd825ee.png)
 
-32. Mengunduh file dari repositori github https://github.com/faridsurya/restapi_codeigniter3. Ekstraksi file aplikasi dan pindahkan pada folder htdocs pada XAMPP. Ubah nama folder menjadi rest-api. image image
+32. Mengunduh file dari repositori github https://github.com/faridsurya/restapi_codeigniter3. Ekstraksi file aplikasi dan pindahkan pada folder htdocs pada XAMPP. Ubah nama folder menjadi rest-api. 
 
-33. memasang modul HTTP pada app.module.ts seperti tampak pada kode berikut: image
+33. memasang modul HTTP pada app.module.ts seperti tampak pada kode berikut: 
+![79332281-c2271180-7f46-11ea-821f-c474031d0a77](https://user-images.githubusercontent.com/62319906/80222639-5c870380-8671-11ea-916e-4f7b9a2f68c0.png)
 
 34. Berikutnya adalah membuat api.service.ts dengan menjalankan perintah berikut ini melalui terminal. " ng g service api"
 
