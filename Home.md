@@ -59,7 +59,8 @@ Membuat Aplikasi Buku Alamat
 20. Karena komponen baru tersebut akan ditampilkan sebagai Dialog maka kita perlu menambahkan komponen tersebut pada atribut EntryComponents yang ada pada app.module.ts.
 ![79321522-b4b55b80-7f35-11ea-82f1-95ca01906d5d](https://user-images.githubusercontent.com/62319906/80221161-192b9580-866f-11ea-952c-00345e7a67d1.png)
 
-21. Membuat desain HTML untuk menambahkan alamat baru. Pada file tambah-alamat/tambah-alamat.component.html buatlah kode HTML berikut: image
+21. Membuat desain HTML untuk menambahkan alamat baru. Pada file tambah-alamat/tambah-alamat.component.html buatlah kode HTML berikut: 
+![79321754-05c54f80-7f36-11ea-8c51-8a2b59ea2ba5](https://user-images.githubusercontent.com/62319906/80221149-16c93b80-866f-11ea-8212-b81ee6ed2083.png)
 
 22. Menambahkan perintah untuk menampilkan dialog dengan cara menambahkan kode pada file app.component.ts. image
 
