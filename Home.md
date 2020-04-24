@@ -48,13 +48,16 @@ Membuat Aplikasi Buku Alamat
 16. Tuliskan juga pada app.component.html 
 ![79320697-6a7faa80-7f34-11ea-9b36-9f13354556cc](https://user-images.githubusercontent.com/62319906/80220600-4592e200-866e-11ea-99db-935736a1178e.png)
 
-17. Kemudian menambahkan dialog. Tambahkan modul MatDialog, MatFormField, dan MatInput pada app.module.ts image
+17. Kemudian menambahkan dialog. Tambahkan modul MatDialog, MatFormField, dan MatInput pada app.module.ts 
+![79320857-a74ba180-7f34-11ea-9299-5ed622078b83](https://user-images.githubusercontent.com/62319906/80221171-1af55900-866f-11ea-98a5-e3a94855678e.png
 
 18. Membuat Component baru untuk membuat desain dialog. Melalui terminal,tuliskan perintah berikut. " ng generate component tambah-alamat"
 
-19. Pada saat komponen baru dibuat, secara otomatis sistem Angular juga menambahkan kode baru pada app.module.ts. Kode baru tersebut adalah: image
+19. Pada saat komponen baru dibuat, secara otomatis sistem Angular juga menambahkan kode baru pada app.module.ts. Kode baru tersebut adalah: 
+![79321394-7cae1880-7f35-11ea-8050-8fae98c65e80](https://user-images.githubusercontent.com/62319906/80221166-19c42c00-866f-11ea-86b6-45c5eecf77a0.png)
 
-20. Karena komponen baru tersebut akan ditampilkan sebagai Dialog maka kita perlu menambahkan komponen tersebut pada atribut EntryComponents yang ada pada app.module.ts. image
+20. Karena komponen baru tersebut akan ditampilkan sebagai Dialog maka kita perlu menambahkan komponen tersebut pada atribut EntryComponents yang ada pada app.module.ts.
+![79321522-b4b55b80-7f35-11ea-82f1-95ca01906d5d](https://user-images.githubusercontent.com/62319906/80221161-192b9580-866f-11ea-952c-00345e7a67d1.png)
 
 21. Membuat desain HTML untuk menambahkan alamat baru. Pada file tambah-alamat/tambah-alamat.component.html buatlah kode HTML berikut: image
 
