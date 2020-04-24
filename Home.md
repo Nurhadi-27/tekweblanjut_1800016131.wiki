@@ -103,11 +103,14 @@ Membuat Aplikasi Buku Alamat
 35. Selanjutnya adalah membuat fungsi pada api.service.ts. Perhatikan kode berikut: 
 ![79332630-601adc00-7f47-11ea-9685-b7df6840e41e](https://user-images.githubusercontent.com/62319906/80222666-63157b00-8671-11ea-8ac8-263d8de203ee.png)
 
-37. Setelah itu, memanggil data pada server melalui komponen app.component.ts. Tambahkan kode berikut ini pada file app.component.ts. image
+37. Setelah itu, memanggil data pada server melalui komponen app.component.ts. Tambahkan kode berikut ini pada file app.component.ts. 
+![79332822-ac661c00-7f47-11ea-8a6d-c091807ee71a](https://user-images.githubusercontent.com/62319906/80223796-f602e500-8672-11ea-999e-cfbc339e376f.png)
 
-38. Jalankan aplikasi Angular dan periksa halaman console pada browser. Fokus pada bagian Network dan perhatikan gambar berikut: image
+38. Jalankan aplikasi Angular dan periksa halaman console pada browser. Fokus pada bagian Network dan perhatikan gambar berikut: 
+![79332908-d6b7d980-7f47-11ea-9b08-487856427e3b](https://user-images.githubusercontent.com/62319906/80223793-f4d1b800-8672-11ea-8daf-f19dc57d51b1.png)
 
-39. Membuat Mysql database. Untuk melakukan hal ini, buatlah data dummy pada Mysql database. Buka aplikasi Phpmyadmin melalui browser dengan alamat localhost/phpmyadmin. Buatlah database baru dengan nama buku_alamat. image
+39. Membuat Mysql database. Untuk melakukan hal ini, buatlah data dummy pada Mysql database. Buka aplikasi Phpmyadmin melalui browser dengan alamat localhost/phpmyadmin. Buatlah database baru dengan nama buku_alamat. 
+![79333003-00710080-7f48-11ea-9ad3-9816b75d37c7](https://user-images.githubusercontent.com/62319906/80223788-f4392180-8672-11ea-9631-8b77e304a842.png)
 
 40. Buatlah data sample dengan mengeksekusi kode sql berikut ini: image
 
