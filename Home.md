@@ -145,9 +145,11 @@ Membuat Aplikasi Buku Alamat
 50. tambahkan modul Form pada app.module.ts. Buka file tersebut dan sesuaikan kode dengan tambahan berikut: 
 ![79334277-2d261780-7f4a-11ea-9199-ce3466475efb](https://user-images.githubusercontent.com/62319906/80224576-17b09c00-8674-11ea-9ad0-1955d1110b53.png)
 
-51. buka file app.component.ts dan sesuaikan kode menjadi seperti dibawah ini: image
+51. buka file app.component.ts dan sesuaikan kode menjadi seperti dibawah ini: 
+![79334380-62cb0080-7f4a-11ea-9e67-b322052eeed7](https://user-images.githubusercontent.com/62319906/80224597-1ed7aa00-8674-11ea-9b16-f64176e08c12.png)
 
-52. sesuaiakan trigger pada tombol yang membuka dialog detail data pada file app.component.html. image
+52. sesuaiakan trigger pada tombol yang membuka dialog detail data pada file app.component.html. 
+![79334484-9443cc00-7f4a-11ea-9773-ad3d345afd49](https://user-images.githubusercontent.com/62319906/80224592-1e3f1380-8674-11ea-8ddd-fe8661820a2f.png)
 
 53. buka file app.component.ts dan sesuaikan kode dengan kode berikut: image
 
