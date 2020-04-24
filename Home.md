@@ -49,7 +49,7 @@ Membuat Aplikasi Buku Alamat
 ![79320697-6a7faa80-7f34-11ea-9b36-9f13354556cc](https://user-images.githubusercontent.com/62319906/80220600-4592e200-866e-11ea-99db-935736a1178e.png)
 
 17. Kemudian menambahkan dialog. Tambahkan modul MatDialog, MatFormField, dan MatInput pada app.module.ts 
-![79320857-a74ba180-7f34-11ea-9299-5ed622078b83](https://user-images.githubusercontent.com/62319906/80221171-1af55900-866f-11ea-98a5-e3a94855678e.png
+![79320857-a74ba180-7f34-11ea-9299-5ed622078b83](https://user-images.githubusercontent.com/62319906/80221171-1af55900-866f-11ea-98a5-e3a94855678e.png)
 
 18. Membuat Component baru untuk membuat desain dialog. Melalui terminal,tuliskan perintah berikut. " ng generate component tambah-alamat"
 
