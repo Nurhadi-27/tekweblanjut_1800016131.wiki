@@ -62,13 +62,16 @@ Membuat Aplikasi Buku Alamat
 21. Membuat desain HTML untuk menambahkan alamat baru. Pada file tambah-alamat/tambah-alamat.component.html buatlah kode HTML berikut: 
 ![79321754-05c54f80-7f36-11ea-8c51-8a2b59ea2ba5](https://user-images.githubusercontent.com/62319906/80221149-16c93b80-866f-11ea-8212-b81ee6ed2083.png)
 
-22. Menambahkan perintah untuk menampilkan dialog dengan cara menambahkan kode pada file app.component.ts. image
+22. Menambahkan perintah untuk menampilkan dialog dengan cara menambahkan kode pada file app.component.ts. 
+![79321909-3f965600-7f36-11ea-80d1-a9473a69b863](https://user-images.githubusercontent.com/62319906/80221183-1d57b300-866f-11ea-9a07-11a1f6094774.png)
 
-23. Tambahkan perintah (click)="tambahAlamat()" pada file app.component.html. image
+23. Tambahkan perintah (click)="tambahAlamat()" pada file app.component.html. 
+![79322109-90a64a00-7f36-11ea-8f90-55a1edc59a45](https://user-images.githubusercontent.com/62319906/80221180-1cbf1c80-866f-11ea-954c-69f7945b911e.png)
 
 24. Buatlah komponen baru dengan menuliskan perintah berikut ini pada terminal : ng generate component detail-alamat
 
-25. Tambahkan kode HTML berikut ini pada detail-alamat.component.html: image
+25. Tambahkan kode HTML berikut ini pada detail-alamat.component.html: 
+![79328346-14186900-7f40-11ea-894a-c265df47c63e](https://user-images.githubusercontent.com/62319906/80221178-1b8def80-866f-11ea-83b3-480f7ad95c58.png)
 
 26. Tambahkan juga komponen DetailAlamatComponent pada app.component.ts dan buat juga fungsi untuk membuka dialog. image
 
