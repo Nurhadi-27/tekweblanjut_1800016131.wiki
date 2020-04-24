@@ -112,7 +112,8 @@ Membuat Aplikasi Buku Alamat
 39. Membuat Mysql database. Untuk melakukan hal ini, buatlah data dummy pada Mysql database. Buka aplikasi Phpmyadmin melalui browser dengan alamat localhost/phpmyadmin. Buatlah database baru dengan nama buku_alamat. 
 ![79333003-00710080-7f48-11ea-9ad3-9816b75d37c7](https://user-images.githubusercontent.com/62319906/80223788-f4392180-8672-11ea-9631-8b77e304a842.png)
 
-40. Buatlah data sample dengan mengeksekusi kode sql berikut ini: 
+40. Buatlah data sample dengan mengeksekusi kode sql berikut ini:
+![79333162-3b733400-7f48-11ea-82da-de30c2451387](https://user-images.githubusercontent.com/62319906/80223784-f307f480-8672-11ea-9972-37553e89bacd.png) 
 
 41. Buka file pada application/config/database.php dan isikan buku_alamat pada atribut database sesuai dengan nama database yang sudah kita buat pada langkah pertama. 
 ![79333236-5e9de380-7f48-11ea-9273-a0ad9026a713](https://user-images.githubusercontent.com/62319906/80223773-f13e3100-8672-11ea-9e5f-8a42a463bfc3.png)
