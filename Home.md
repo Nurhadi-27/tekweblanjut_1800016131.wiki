@@ -151,11 +151,14 @@ Membuat Aplikasi Buku Alamat
 52. sesuaiakan trigger pada tombol yang membuka dialog detail data pada file app.component.html. 
 ![79334484-9443cc00-7f4a-11ea-9773-ad3d345afd49](https://user-images.githubusercontent.com/62319906/80224592-1e3f1380-8674-11ea-8ddd-fe8661820a2f.png)
 
-53. buka file app.component.ts dan sesuaikan kode dengan kode berikut: image
+53. buka file app.component.ts dan sesuaikan kode dengan kode berikut: 
+![79334579-be958980-7f4a-11ea-918e-56d88c7e9545](https://user-images.githubusercontent.com/62319906/80226159-36b02d80-8676-11ea-975f-8f69d3d44add.png)
 
-54. buka file detail-alamat.component.ts dan sesuaikan kode menjadi seperti berikut: image
+54. buka file detail-alamat.component.ts dan sesuaikan kode menjadi seperti berikut: 
+![79334628-d705a400-7f4a-11ea-8b64-b83410681438](https://user-images.githubusercontent.com/62319906/80226153-36179700-8676-11ea-9bc4-3053328ad3fe.png)
 
-55. buka file detail-alamat.component.html dan sesuaikan kode menjadi seperti berikut ini: image
+55. buka file detail-alamat.component.html dan sesuaikan kode menjadi seperti berikut ini: 
+![79334683-f0a6eb80-7f4a-11ea-9195-a57b6a0da367](https://user-images.githubusercontent.com/62319906/80226151-357f0080-8676-11ea-8eed-d34ec2f4abc9.png)
 
 56. buka file app.component.html dan pastikan tombol Edit Data sudah memuat perintah untuk membuka dialog, dilengkapi dengan parameter item (editAlamat(item)). image
 
