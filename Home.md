@@ -6,7 +6,8 @@ Membuat Aplikasi Buku Alamat
 ![79317523-fe02ac80-7f2f-11ea-847c-043af7835e72](https://user-images.githubusercontent.com/62319906/80219674-031cd580-866d-11ea-981b-e086e3372cef.png)
 
 
-3. Jika sudah kemudian tuliskan "ng s" Capture
+3. Jika sudah kemudian tuliskan "ng s" 
+![79317908-808b6c00-7f30-11ea-9714-edbe3b1d3f04](https://user-images.githubusercontent.com/62319906/80219829-38292800-866d-11ea-9442-c4976832abb6.jpg)
 
 4. Kemudian buka browser anda dan tuliskan "localhost:4200"
 
