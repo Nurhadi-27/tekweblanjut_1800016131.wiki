@@ -136,11 +136,14 @@ Membuat Aplikasi Buku Alamat
 47. buka kembali file api.service.ts dan sesuaikan kode sehingga menjadi seperti dibawah ini: 
 ![79333952-a1ac8680-7f49-11ea-9b71-6a46ee63db2b](https://user-images.githubusercontent.com/62319906/80224586-1bdcb980-8674-11ea-992c-08d4d97dbbc2.png)
 
-48. buka file tambah-alamat.component.ts. Sesuaikan kode terhadap penambahan kode berikut: image
+48. buka file tambah-alamat.component.ts. Sesuaikan kode terhadap penambahan kode berikut:
+![79334095-e0424100-7f49-11ea-87f6-c514592792b5](https://user-images.githubusercontent.com/62319906/80224585-1aab8c80-8674-11ea-97fa-88416217efa2.png)
 
-49. buka file tambah-alamat.component.html dan sesuaikan sehigga kode menjadi seperti berikut ini: image
+49. buka file tambah-alamat.component.html dan sesuaikan sehigga kode menjadi seperti berikut ini: 
+![79334163-fbad4c00-7f49-11ea-864c-f9d6d54646e7](https://user-images.githubusercontent.com/62319906/80224583-1a12f600-8674-11ea-8d92-c03aebfdef3b.png)
 
-50. tambahkan modul Form pada app.module.ts. Buka file tersebut dan sesuaikan kode dengan tambahan berikut: image
+50. tambahkan modul Form pada app.module.ts. Buka file tersebut dan sesuaikan kode dengan tambahan berikut: 
+![79334277-2d261780-7f4a-11ea-9199-ce3466475efb](https://user-images.githubusercontent.com/62319906/80224576-17b09c00-8674-11ea-9ad0-1955d1110b53.png)
 
 51. buka file app.component.ts dan sesuaikan kode menjadi seperti dibawah ini: image
 
