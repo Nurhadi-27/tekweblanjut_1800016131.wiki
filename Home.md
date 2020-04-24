@@ -73,13 +73,16 @@ Membuat Aplikasi Buku Alamat
 25. Tambahkan kode HTML berikut ini pada detail-alamat.component.html: 
 ![79328346-14186900-7f40-11ea-894a-c265df47c63e](https://user-images.githubusercontent.com/62319906/80221178-1b8def80-866f-11ea-83b3-480f7ad95c58.png)
 
-26. Tambahkan juga komponen DetailAlamatComponent pada app.component.ts dan buat juga fungsi untuk membuka dialog. image
+26. Tambahkan juga komponen DetailAlamatComponent pada app.component.ts dan buat juga fungsi untuk membuka dialog. 
+![79328519-5f327c00-7f40-11ea-8f9f-74a11b8c3146](https://user-images.githubusercontent.com/62319906/80222662-614bb780-8671-11ea-960f-1ddd09765cb6.png)
 
-27. Kemudian panggil fungsi detailAlamat() melalui tombol DETAIL pada list menu. image
+27. Kemudian panggil fungsi detailAlamat() melalui tombol DETAIL pada list menu. 
+![79328644-96089200-7f40-11ea-8e08-f3dd249b5805](https://user-images.githubusercontent.com/62319906/80222658-60b32100-8671-11ea-8458-61ea5df5b82a.png)
 
 28. membuat komponen dialog-konfirmasi menggunakan perintah berikut ini. Perintah ini adalah shortcut untuk membuat komponen baru pada Angular. ng g c dialog-konfirmasi
 
-29. Menambahkan DialogKonfirmasiComponent pada atribut entryComponents pada file app.module.ts.Import komponen DialogKonfirmasiComponent pada app.component.ts dan tambahkan fungsi untuk menampilkan dialog. image
+29. Menambahkan DialogKonfirmasiComponent pada atribut entryComponents pada file app.module.ts.Import komponen DialogKonfirmasiComponent pada app.component.ts dan tambahkan fungsi untuk menampilkan dialog. 
+![79328861-eb44a380-7f40-11ea-9496-2e1165a47194](https://user-images.githubusercontent.com/62319906/80222655-5f81f400-8671-11ea-947b-af985caff883.png)
 
 30. tambahkan kode HTML pada file dialog-konfirmasi/dialog-konfirmasi.html. image
 
