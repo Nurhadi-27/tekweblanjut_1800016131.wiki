@@ -11,11 +11,14 @@ Membuat Aplikasi Buku Alamat
 
 4. Kemudian buka browser anda dan tuliskan "localhost:4200"
 
-5. Setelah itu buka SublimeText untuk membuka semua folder yang telah di buat di angular image
+5. Setelah itu buka SublimeText untuk membuka semua folder yang telah di buat di angular 
+![79318262-f0015b80-7f30-11ea-93b9-56db7790f133](https://user-images.githubusercontent.com/62319906/80219826-36f7fb00-866d-11ea-955c-0f0f407ded45.png)
 
-6. Kemudian memasangkan template, dengan menuliskan di CMD : "ng add @angular/material", kemudian pilihlah tema nya image
+6. Kemudian memasangkan template, dengan menuliskan di CMD : "ng add @angular/material", kemudian pilihlah tema nya 
+![79318858-c39a0f00-7f31-11ea-8842-057048a774eb](https://user-images.githubusercontent.com/62319906/80219824-365f6480-866d-11ea-8174-835baa02bb3e.png)
 
-7. memasang beberapa komponen UI kedalam aplikasi. Dengan Memasukkan modul komponen Material Desain kedalam modul "app.module.ts" Buka file "app.module.ts" dan import modul maerial desain seperti pada kode program berikut: image
+7. memasang beberapa komponen UI kedalam aplikasi. Dengan Memasukkan modul komponen Material Desain kedalam modul "app.module.ts" Buka file "app.module.ts" dan import modul maerial desain seperti pada kode program berikut: 
+![79319264-49b65580-7f32-11ea-9423-38f56dbcc8b4](https://user-images.githubusercontent.com/62319906/80219815-33fd0a80-866d-11ea-8fe9-5517382d84c4.png)
 
 8. Kemudian Memasukkan komponen desain pada app.component.html image
 
