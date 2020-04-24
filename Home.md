@@ -163,13 +163,17 @@ Membuat Aplikasi Buku Alamat
 56. buka file app.component.html dan pastikan tombol Edit Data sudah memuat perintah untuk membuka dialog, dilengkapi dengan parameter item (editAlamat(item)). 
 ![79334761-19c77c00-7f4b-11ea-8310-b165ccf3dca4](https://user-images.githubusercontent.com/62319906/80226144-331ca680-8676-11ea-8845-56bbf32f0560.png)
 
-57. sesuaikan kode pada app.component.ts sehingga fungsi untuk menampilkan dialog formulir menjadi seperti berikut: image
+57. sesuaikan kode pada app.component.ts sehingga fungsi untuk menampilkan dialog formulir menjadi seperti berikut: 
+![79334866-41b6df80-7f4b-11ea-9643-b100d44d2446](https://user-images.githubusercontent.com/62319906/80226183-3adc4b00-8676-11ea-9a02-cb2b01043289.png)
 
-58. sesuaikan file tambah-alamat.component.ts menjadi seperti di bawah ini: image
+58. sesuaikan file tambah-alamat.component.ts menjadi seperti di bawah ini: 
+![79334941-614e0800-7f4b-11ea-861c-46acbce3876a](https://user-images.githubusercontent.com/62319906/80226175-3a43b480-8676-11ea-901c-942c0928b6f0.png)
 
-59. Kita juga perlu melakukan modifikasi juga terhadap file app.component.ts untuk fungsi buatAlamat() agar fungsi simpan(data) memiliki dua fungsi yakni menambahkan data baru atau memperbarui data yang sudah ada. Sesuaikan kode pada app.component.ts menjadi seperti berikut ini: image
+59. Kita juga perlu melakukan modifikasi juga terhadap file app.component.ts untuk fungsi buatAlamat() agar fungsi simpan(data) memiliki dua fungsi yakni menambahkan data baru atau memperbarui data yang sudah ada. Sesuaikan kode pada app.component.ts menjadi seperti berikut ini: 
+![79335051-95292d80-7f4b-11ea-80d7-2a3f31275cb2](https://user-images.githubusercontent.com/62319906/80226172-39ab1e00-8676-11ea-87b2-cfc723d98d87.png)
 
-60. Untuk menambahka fungsi penghapusan data, kita perlu untuk melakukan modifikasi pada app.component.ts. Sesuaikan kode sehigga menjadi seperti berikut: image
+60. Untuk menambahka fungsi penghapusan data, kita perlu untuk melakukan modifikasi pada app.component.ts. Sesuaikan kode sehigga menjadi seperti berikut: 
+![79335138-b558ec80-7f4b-11ea-89a9-a58bbd17ae66](https://user-images.githubusercontent.com/62319906/80226163-37e15a80-8676-11ea-8a91-8970350afa5a.png)
 
 61. Pastikan perintah hapus pada tombol sudah dilengkapi dengan paramter id data. image
 
