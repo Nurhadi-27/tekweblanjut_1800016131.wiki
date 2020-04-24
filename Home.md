@@ -160,7 +160,8 @@ Membuat Aplikasi Buku Alamat
 55. buka file detail-alamat.component.html dan sesuaikan kode menjadi seperti berikut ini: 
 ![79334683-f0a6eb80-7f4a-11ea-9195-a57b6a0da367](https://user-images.githubusercontent.com/62319906/80226151-357f0080-8676-11ea-8eed-d34ec2f4abc9.png)
 
-56. buka file app.component.html dan pastikan tombol Edit Data sudah memuat perintah untuk membuka dialog, dilengkapi dengan parameter item (editAlamat(item)). image
+56. buka file app.component.html dan pastikan tombol Edit Data sudah memuat perintah untuk membuka dialog, dilengkapi dengan parameter item (editAlamat(item)). 
+![79334761-19c77c00-7f4b-11ea-8310-b165ccf3dca4](https://user-images.githubusercontent.com/62319906/80226144-331ca680-8676-11ea-8845-56bbf32f0560.png)
 
 57. sesuaikan kode pada app.component.ts sehingga fungsi untuk menampilkan dialog formulir menjadi seperti berikut: image
 
