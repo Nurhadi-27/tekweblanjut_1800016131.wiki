@@ -97,9 +97,11 @@ Membuat Aplikasi Buku Alamat
 
 34. Berikutnya adalah membuat api.service.ts dengan menjalankan perintah berikut ini melalui terminal. " ng g service api"
 
-35. Perintah ng g service api akan menciptakan dua file yaitu api.service.spec.ts dan api.service.ts. Tuliskan kode berikut ini pada file api.service.ts. image
+35. Perintah ng g service api akan menciptakan dua file yaitu api.service.spec.ts dan api.service.ts. Tuliskan kode berikut ini pada file api.service.ts. 
+![79332499-1f22c780-7f47-11ea-829f-af7aa9ed7fe6](https://user-images.githubusercontent.com/62319906/80222631-5abd4000-8671-11ea-935b-815d2f40ce65.png)
 
-35. Selanjutnya adalah membuat fungsi pada api.service.ts. Perhatikan kode berikut: image
+35. Selanjutnya adalah membuat fungsi pada api.service.ts. Perhatikan kode berikut: 
+![79332630-601adc00-7f47-11ea-9685-b7df6840e41e](https://user-images.githubusercontent.com/62319906/80222666-63157b00-8671-11ea-8ac8-263d8de203ee.png)
 
 37. Setelah itu, memanggil data pada server melalui komponen app.component.ts. Tambahkan kode berikut ini pada file app.component.ts. image
 
