@@ -20,11 +20,14 @@ Membuat Aplikasi Buku Alamat
 7. memasang beberapa komponen UI kedalam aplikasi. Dengan Memasukkan modul komponen Material Desain kedalam modul "app.module.ts" Buka file "app.module.ts" dan import modul maerial desain seperti pada kode program berikut: 
 ![79319264-49b65580-7f32-11ea-9423-38f56dbcc8b4](https://user-images.githubusercontent.com/62319906/80219815-33fd0a80-866d-11ea-8fe9-5517382d84c4.png)
 
-8. Kemudian Memasukkan komponen desain pada app.component.html image
+8. Kemudian Memasukkan komponen desain pada app.component.html
+![79319445-871ae300-7f32-11ea-9484-0635d85bed1f](https://user-images.githubusercontent.com/62319906/80219841-3a8b8200-866d-11ea-8cf9-7833d003c475.png)
 
-9.Tambahkan CSS pada file app.component.css dengan kode berikut ini: image
+9.Tambahkan CSS pada file app.component.css dengan kode berikut ini: 
+![79319614-bf222600-7f32-11ea-8246-3d167ba0c5fb](https://user-images.githubusercontent.com/62319906/80219838-39f2eb80-866d-11ea-8011-110943ded854.png)
 
-10. Menambahkan modul komponen Button pada app.module.ts image
+10. Menambahkan modul komponen Button pada app.module.ts 
+![79319869-1a541880-7f33-11ea-861b-55e55aa4ac07](https://user-images.githubusercontent.com/62319906/80219831-38c1be80-866d-11ea-8c47-90ea9dae4e58.png)
 
 11. Tambahkan button pada app.component.html didalam Toolbar image
 
