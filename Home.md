@@ -175,9 +175,11 @@ Membuat Aplikasi Buku Alamat
 60. Untuk menambahka fungsi penghapusan data, kita perlu untuk melakukan modifikasi pada app.component.ts. Sesuaikan kode sehigga menjadi seperti berikut: 
 ![79335138-b558ec80-7f4b-11ea-89a9-a58bbd17ae66](https://user-images.githubusercontent.com/62319906/80226163-37e15a80-8676-11ea-8a91-8970350afa5a.png)
 
-61. Pastikan perintah hapus pada tombol sudah dilengkapi dengan paramter id data. image
+61. Pastikan perintah hapus pada tombol sudah dilengkapi dengan paramter id data. 
+![79335216-d4f01500-7f4b-11ea-9d8f-9122ddea0fce](https://user-images.githubusercontent.com/62319906/80226674-dcfc3300-8676-11ea-9600-d8d142aebe37.png)
 
-62. Semua fungsi CRUD pada aplikasi Angular sudah tersedia. Tahap terakhir adalah mendistribusikan aplikasi Angular agar dapat dijalankan pada browser. Jalankan perintah berikut ini: image
+62. Semua fungsi CRUD pada aplikasi Angular sudah tersedia. Tahap terakhir adalah mendistribusikan aplikasi Angular agar dapat dijalankan pada browser. Jalankan perintah berikut ini: 
+![79335343-0d8fee80-7f4c-11ea-8d8d-cd897a765750](https://user-images.githubusercontent.com/62319906/80226667-db326f80-8676-11ea-8ead-28d648e9a4fa.png)
 
 63. File-file di atas merupakan file hasil deployment Angular yang dapat dijalankan di berbagai lingkungan misalnya web, ekstensi Chrome, aplikasi desktop, maupun aplikasi mobile. Pindahkan isi folder tersebut pada folder htdocs pada Xampp. Pastikan nama folder pada htdocs adalah buku-alamat. Akses melalui browser dengan alamat localhost/buku-alamat. Itulah aplikasi Angular pertama Anda yang berhasil didistribusikan dalam web. image
 
