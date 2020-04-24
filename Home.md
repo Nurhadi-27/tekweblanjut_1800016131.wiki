@@ -118,11 +118,14 @@ Membuat Aplikasi Buku Alamat
 41. Buka file pada application/config/database.php dan isikan buku_alamat pada atribut database sesuai dengan nama database yang sudah kita buat pada langkah pertama. 
 ![79333236-5e9de380-7f48-11ea-9273-a0ad9026a713](https://user-images.githubusercontent.com/62319906/80223773-f13e3100-8672-11ea-9e5f-8a42a463bfc3.png)
 
-42. Berikutnya buka file application/controllers/Api.php yang ada pada aplikasi API Codeigniter. image
+42. Berikutnya buka file application/controllers/Api.php yang ada pada aplikasi API Codeigniter.
+![79333288-79705800-7f48-11ea-9fb7-b55852aa17a6](https://user-images.githubusercontent.com/62319906/80223805-f8653f00-8672-11ea-89c8-f9fb869863e4.png)
 
-43. Kemudian coba menggunakan link ini "http://localhost/rest-api/index.php/api/data " image
+43. Kemudian coba menggunakan link ini "http://localhost/rest-api/index.php/api/data " 
+![79333381-a0c72500-7f48-11ea-8316-2cebe7b76e4d](https://user-images.githubusercontent.com/62319906/80223803-f7cca880-8672-11ea-9442-db1103622e11.png)
 
-44. update file api.service.ts sehingga menjadi seperti kode berikut: image
+44. update file api.service.ts sehingga menjadi seperti kode berikut: 
+![79333547-f00d5580-7f48-11ea-8052-6bfb58190842](https://user-images.githubusercontent.com/62319906/80223798-f69b7b80-8672-11ea-8cf1-53cb2fd648d0.png)
 
 45. Update file app.component.ts. image
 
