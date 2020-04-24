@@ -38,7 +38,8 @@ Membuat Aplikasi Buku Alamat
 13. Membuat desain card pada app.component.html. Gambar pada matListAvatar mengarah pada folder src/assets. Oleh sebab itu Anda perlu menambahkan gambar dengan nama avatar.png agar gambar tersebut muncul sebagai avatar pada list yang dibuat. 
 ![79320352-e75e5480-7f33-11ea-875f-228a6614574b](https://user-images.githubusercontent.com/62319906/80220582-41ff5b00-866e-11ea-9196-08cba91737cc.png)
 
-14. Menambahkan CSS pada app.component.css. CSS .container akan membuat tampilan card memiliki batas 100px di kanan dan kiri serta batas 50px di atas dan bawah. image
+14. Menambahkan CSS pada app.component.css. CSS .container akan membuat tampilan card memiliki batas 100px di kanan dan kiri serta batas 50px di atas dan bawah. 
+![79320405-fe04ab80-7f33-11ea-8572-7c3feed35432](https://user-images.githubusercontent.com/62319906/80220576-40359780-866e-11ea-9dc4-ab16ba3cd926.png)
 
 15. Kemudian membuat list menu. Tambahkan kode pada bagian berikut ini Pada app.module.ts. image
 
