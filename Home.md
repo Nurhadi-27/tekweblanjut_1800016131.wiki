@@ -3,7 +3,7 @@ Membuat Aplikasi Buku Alamat
 1. Pertama pastikan laptop/komputer anda sudah di install aplikasi node.js atau yang pada pertemuan sebelumnya.
 
 2. Kemudian buka CMD dan tuliskan "ng new buku-alamat", jika sudah maka akan muncul tulisan "Would you like to add Angular routing? (y/N)" maka pilihlah "y". kemudian pilih lagi "CSS". image
-![79322109-90a64a00-7f36-11ea-8f90-55a1edc59a45](https://user-images.githubusercontent.com/62319906/80219042-3448d600-866c-11ea-9549-fa03d0cb027a.png)
+
 
 3. Jika sudah kemudian tuliskan "ng s" Capture
 
